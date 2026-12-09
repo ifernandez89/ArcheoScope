@@ -106,6 +106,7 @@ export default function Home() {
         main:active { opacity: 0.9; }
       `}</style>
     </main>
+    <a href="https://cafecito.app/ifernandez89" target="_blank" rel="noopener noreferrer" style={{ position: 'fixed', bottom: 'max(16px, env(safe-area-inset-bottom))', right: '16px', zIndex: 1, display: 'inline-flex', alignItems: 'center', gap: '6px', minHeight: '44px', padding: '0 12px', borderRadius: '8px', background: '#011613', color: '#a7f3d0', fontSize: '13px' }}><span aria-hidden="true">&#9749;</span> Cafecito</a>
     </>
   )
 }
